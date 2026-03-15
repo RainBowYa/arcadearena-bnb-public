@@ -1,0 +1,26 @@
+{
+  "network": "bsc-mainnet",
+  "chainId": 56,
+  "contracts": [
+    {
+      "name": "MASTER",
+      "address": "0xc5E4d57D6A0700E9b7bEE5A2B3dC607E96F45250",
+      "role": "Core game control and authorization"
+    },
+    {
+      "name": "FEE",
+      "address": "0xE4EE085a329ae4755D424fCBA3a2cA8566fbCc74",
+      "role": "Platform fee collection and settlement"
+    },
+    {
+      "name": "PRIZE",
+      "address": "0x77b37C889f332Ab7414CA122f2d9b9eE52c2E766",
+      "role": "Prize pool management and payout"
+    },
+    {
+      "name": "HOUSE",
+      "address": "0x4D3338004160Cca6aDbA0b7e2107d6D80586F0B8",
+      "role": "Operational treasury wallet"
+    }
+  ]
+}
